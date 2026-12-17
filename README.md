@@ -16,13 +16,13 @@
 Acceso rápido al menú lateral, pizarra directa, controles de inicio/root, barra de acciones rápidas y gestión de entradas desde la pantalla principal.
 
 <p align="center">
-  <img src="docs/assets/01_oscura_menu.png" width="40%" alt="Menú modo oscuro de DemoniDraw" />
-  <img src="docs/assets/02_oscura_interfaz.png" width="40%" alt="Interfaz modo oscuro de DemoniDraw" />
+  <img src="https://github.com/Jaypsmall/DemoniDraw/blob/master/docs/assets/01_oscura_menu.png" width="40%" alt="Menú modo oscuro de DemoniDraw" />
+  <img src="https://github.com/Jaypsmall/DemoniDraw/blob/master/docs/assets/02_oscura_interfaz.png" width="40%" alt="Interfaz modo oscuro de DemoniDraw" />
 </p>
 
 <p align="center">
-  <img src="docs/assets/1_clara_menu.png" width="40%" alt="Menú modo claro de DemoniDraw" />
-  <img src="docs/assets/2_clara_interfaz.png" width="40%" alt="Interfaz modo claro de DemoniDraw" />
+  <img src="https://github.com/Jaypsmall/DemoniDraw/blob/master/docs/assets/1_clara_menu.png" width="40%" alt="Menú modo claro de DemoniDraw" />
+  <img src="https://github.com/Jaypsmall/DemoniDraw/blob/master/docs/assets/2_clara_interfaz.png" width="40%" alt="Interfaz modo claro de DemoniDraw" />
 </p>
 
 ---
@@ -50,15 +50,15 @@ Acceso rápido al menú lateral, pizarra directa, controles de inicio/root, barr
 Crea y organiza nuevas entradas combinando figuras/gestos, acciones rápidas y secuencias automatizadas, con soporte tanto en modo oscuro como en modo claro.
 
 <p align="center">
-  <img src="docs/assets/03_oscura_añadir.png" width="31%" alt="Añadir entrada 1 modo oscuro" />
-  <img src="docs/assets/04_oscura_añadir.png" width="31%" alt="Añadir entrada 2 modo oscuro" />
-  <img src="docs/assets/05_oscura_gestos.png" width="31%" alt="Gestos modo oscuro" />
+  <img src="https://github.com/Jaypsmall/DemoniDraw/blob/master/docs/assets/03_oscura_añadir.png" width="31%" alt="Añadir entrada 1 modo oscuro" />
+  <img src="https://github.com/Jaypsmall/DemoniDraw/blob/master/docs/assets/04_oscura_añadir.png" width="31%" alt="Añadir entrada 2 modo oscuro" />
+  <img src="https://github.com/Jaypsmall/DemoniDraw/blob/master/docs/assets/05_oscura_gestos.png" width="31%" alt="Gestos modo oscuro" />
 </p>
 
 <p align="center">
-  <img src="docs/assets/3_clara_añadir.png" width="31%" alt="Añadir entrada 1 modo claro" />
-  <img src="docs/assets/4_clara_añadir.png" width="31%" alt="Añadir entrada 2 modo claro" />
-  <img src="docs/assets/5_clara_gestos.png" width="31%" alt="Gestos modo claro" />
+  <img src="https://github.com/Jaypsmall/DemoniDraw/blob/master/docs/assets/3_clara_añadir.png" width="31%" alt="Añadir entrada 1 modo claro" />
+  <img src="https://github.com/Jaypsmall/DemoniDraw/blob/master/docs/assets/4_clara_añadir.png" width="31%" alt="Añadir entrada 2 modo claro" />
+  <img src="https://github.com/Jaypsmall/DemoniDraw/blob/master/docs/assets/5_clara_gestos.png" width="31%" alt="Gestos modo claro" />
 </p>
 
 ---
@@ -68,13 +68,13 @@ Crea y organiza nuevas entradas combinando figuras/gestos, acciones rápidas y s
 Consulta la guía de uso de la herramienta y accede al Portal Demoníaco con extras y funciones adicionales dentro de la app.
 
 <p align="center">
-  <img src="docs/assets/06_oscura_ayuda.png" width="40%" alt="Ayuda modo oscuro de DemoniDraw" />
-  <img src="docs/assets/07_oscura_portal.png" width="40%" alt="Portal modo oscuro de DemoniDraw" />
+  <img src="https://github.com/Jaypsmall/DemoniDraw/blob/master/docs/assets/06_oscura_ayuda.png" width="40%" alt="Ayuda modo oscuro de DemoniDraw" />
+  <img src="https://github.com/Jaypsmall/DemoniDraw/blob/master/docs/assets/07_oscura_portal.png" width="40%" alt="Portal modo oscuro de DemoniDraw" />
 </p>
 
 <p align="center">
-  <img src="docs/assets/6_clara_ayuda.png" width="40%" alt="Ayuda modo claro de DemoniDraw" />
-  <img src="docs/assets/7_clara_portal.png" width="40%" alt="Portal modo claro de DemoniDraw" />
+  <img src="https://github.com/Jaypsmall/DemoniDraw/blob/master/docs/assets/6_clara_ayuda.png" width="40%" alt="Ayuda modo claro de DemoniDraw" />
+  <img src="https://github.com/Jaypsmall/DemoniDraw/blob/master/docs/assets/7_clara_portal.png" width="40%" alt="Portal modo claro de DemoniDraw" />
 </p>
 
 ---
